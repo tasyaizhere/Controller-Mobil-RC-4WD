@@ -1,0 +1,6 @@
+{
+  "name": "CyberRC Controller",
+  "description": "Landscape cyber-cockpit console and low-latency WebSocket steering dashboard for 4WD ESP32/IoT cars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
